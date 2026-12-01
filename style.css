@@ -1,0 +1,16 @@
+:root { --black:#0B0B0B; --ember:#FF5A1F; --paper:#F2EDE4; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--black); color:var(--paper); font:17px/1.65 Inter, system-ui, -apple-system, sans-serif; }
+header { border-bottom:3px solid var(--ember); padding:28px 24px; display:flex; align-items:center; gap:16px; max-width:820px; margin:0 auto; }
+header img { width:56px; height:56px; border-radius:50%; }
+header a.brand { color:var(--paper); text-decoration:none; font:700 28px/1 "Anton", Impact, sans-serif; letter-spacing:.02em; text-transform:uppercase; }
+nav { margin-left:auto; display:flex; gap:18px; font-size:15px; }
+nav a { color:var(--paper); opacity:.8; text-decoration:none; }
+nav a:hover { color:var(--ember); opacity:1; }
+main { max-width:820px; margin:0 auto; padding:40px 24px 80px; }
+h1 { font:700 44px/1.1 "Anton", Impact, sans-serif; text-transform:uppercase; margin:0 0 8px; }
+h2 { color:var(--ember); font-size:20px; margin:36px 0 8px; }
+p, li { color:#d9d4cb; }
+a { color:var(--ember); }
+.tag { color:var(--ember); font-weight:600; margin:0 0 28px; }
+footer { max-width:820px; margin:0 auto; padding:24px; border-top:1px solid #2a2a2a; font-size:14px; opacity:.7; }
